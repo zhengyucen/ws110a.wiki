@@ -18,7 +18,7 @@ list.push(fo)
 ```{r}
 await app.listen({ port: 8000 });
 ```
-## 非同步函數async (ctx)/*讀檔案用
+## 非同步函數async (ctx)/*讀檔案用(資源較慢回來又有用await)
 ```{r}
 app.use(async (ctx) => {
   console.log('path=', ctx.request.url.pathname)
