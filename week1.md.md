@@ -18,3 +18,13 @@ list.push(fo)
 ```{r}
 await app.listen({ port: 8000 });
 ```
+## 非同步函數async (ctx)/*讀檔案用
+```{r}
+app.use(async (ctx) => {
+  console.log('path=', ctx.request.url.pathname)
+  await send(ctx, ctx.request.url.pathname, {
+    // root: `${Deno.cwd()}/public/`,
+    root: Deno.cwd()+'/public/',
+    index: "index.html",
+  });
+```
