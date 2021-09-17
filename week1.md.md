@@ -4,7 +4,10 @@
  502  deno run --allow-read read.js
 
  504  deno run -A read.js
-
+# 取得目前資料
+```{r}
+console.log('cwd=', Deno.cwd())
+```
 ## JS
  * 擺回陣列
 
