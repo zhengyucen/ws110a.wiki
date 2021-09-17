@@ -4,6 +4,6 @@
  * 504  deno run -A read.js
 ##JS
  * 擺回陣列
-ˋˋˋ[r]
+```{r}
 list.push(fo)
 ˋˋˋ
