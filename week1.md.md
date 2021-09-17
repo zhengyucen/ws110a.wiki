@@ -11,3 +11,7 @@
 ```{r}
 list.push(fo)
 ```
+##等待await
+```{r}
+await app.listen({ port: 8000 });
+```
