@@ -19,6 +19,7 @@ list.push(fo)
 await app.listen({ port: 8000 });
 ```
 ## 非同步函數async (ctx)/*讀檔案用(資源較慢回來又有用await)
+## root找路徑 cwd當前目錄下的public
 ```{r}
 app.use(async (ctx) => {
   console.log('path=', ctx.request.url.pathname)
